@@ -1,0 +1,450 @@
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0B0E17">
+  <meta name="description" content="Mouad Gourita — Full Stack Developer based in Morocco.">
+  <title>Mouad Gourita — Full Stack Developer</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="eba26313e217c14c===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#2563EB',
+        'on-primary': '#FFFFFF',
+        'primary-glow': '#4D8EFF',
+        'primary-soft': '#ADC6FF',
+        'on-primary-soft': '#002E6A',
+        'secondary': '#6D3BD7',
+        'on-secondary': '#FFFFFF',
+        'secondary-soft': '#D0BCFF',
+        'on-secondary-soft': '#3C0091',
+        'surface': '#0B0E17',
+        'on-surface': '#F1F5F9',
+        'surface-container-low': '#121624',
+        'surface-container': '#181C2E',
+        'surface-container-high': '#22273E',
+        'on-surface-variant': '#A6ABBA',
+        'outline': '#8C909F',
+        'outline-variant': '#2B3147',
+        'status-available': '#10B981',
+        'on-status-available': '#022C22',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '36px',
+        'page-margin': '20px',
+      },
+      fontFamily: {
+        'display': ['"Inter"', 'sans-serif'],
+        'headline': ['"Inter"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.75px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg': ['22px', { lineHeight: '28px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['20px', { lineHeight: '26px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'body-lg': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'mono-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '450ms',
+        'card-hover': '250ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'card-hover': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-enter': 'cubic-bezier(0.16, 1, 0.3, 1)',
+        'card-hover': 'ease-out',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Spline+Sans+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+
+    /* 2026 Spatial Aurora Backdrop */
+    .spatial-backdrop {
+      background-color: #0B0E17;
+      background-image:
+        radial-gradient(ellipse 90% 55% at 50% -15%, rgba(77, 142, 255, 0.24), transparent 65%),
+        radial-gradient(ellipse 65% 50% at 90% 15%, rgba(109, 59, 215, 0.22), transparent 60%),
+        radial-gradient(ellipse 75% 55% at 10% 75%, rgba(37, 99, 235, 0.14), transparent 65%);
+    }
+
+    /* 2026 Liquid Glass Surface with Specular Rim Light */
+    .liquid-glass {
+      background: linear-gradient(155deg, rgba(34, 39, 62, 0.62) 0%, rgba(18, 22, 36, 0.72) 100%);
+      backdrop-filter: blur(28px) saturate(160%);
+      -webkit-backdrop-filter: blur(28px) saturate(160%);
+      box-shadow:
+        inset 0 1px 0 0 rgba(255, 255, 255, 0.14),
+        inset 0 0 0 1px rgba(255, 255, 255, 0.05),
+        0 20px 44px -14px rgba(0, 0, 0, 0.65);
+    }
+
+    .liquid-glass-tile {
+      background: linear-gradient(160deg, rgba(34, 39, 62, 0.52) 0%, rgba(24, 28, 46, 0.68) 100%);
+      backdrop-filter: blur(20px) saturate(150%);
+      -webkit-backdrop-filter: blur(20px) saturate(150%);
+      box-shadow:
+        inset 0 1px 0 0 rgba(255, 255, 255, 0.11),
+        0 12px 28px -10px rgba(0, 0, 0, 0.5);
+    }
+
+    .liquid-cta {
+      box-shadow:
+        inset 0 1px 0 0 rgba(255, 255, 255, 0.35),
+        0 12px 32px -6px rgba(37, 99, 235, 0.55);
+    }
+
+    /* Smooth staggered entrance (transform + opacity only) */
+    @keyframes spatialEnter {
+      from {
+        opacity: 0;
+        transform: translateY(16px) scale(0.985);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+      }
+    }
+
+    .animate-spatial {
+      animation: spatialEnter 550ms cubic-bezier(0.16, 1, 0.3, 1) both;
+    }
+    .stagger-1 { animation-delay: 60ms; }
+    .stagger-2 { animation-delay: 120ms; }
+    .stagger-3 { animation-delay: 180ms; }
+    .stagger-4 { animation-delay: 240ms; }
+    .stagger-5 { animation-delay: 300ms; }
+
+    @media (prefers-reduced-motion: reduce) {
+      .animate-spatial {
+        animation: none;
+      }
+    }
+
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+
+    .profile-image-fallback {
+      background:
+        radial-gradient(circle at 30% 20%, rgba(173, 198, 255, 0.28), transparent 34%),
+        linear-gradient(145deg, #2563EB, #6D3BD7);
+    }
+
+    @media (hover: hover) {
+      .quick-link:hover .quick-link-icon {
+        transform: translateY(-1px) scale(1.04);
+      }
+    }
+
+    .quick-link-icon {
+      transition: transform 250ms cubic-bezier(0.16, 1, 0.3, 1);
+    }
+  </style>
+</head>
+<body class="spatial-backdrop text-on-surface font-body antialiased selection:bg-primary/30 selection:text-on-surface">
+
+  <main class="min-h-screen w-full max-w-md md:max-w-2xl lg:max-w-3xl mx-auto px-page-margin pt-gutter-lg pb-gutter-lg md:py-section flex flex-col gap-gutter-lg">
+
+    <!-- 1. 2026 SPATIAL IDENTITY PASS (HERO + PRIMARY CTA) -->
+    <section aria-label="Digital identity pass" class="animate-spatial liquid-glass rounded-xl p-gutter-lg md:p-gutter-xl border border-outline-variant/60 flex flex-col gap-gutter-lg">
+      <!-- Pass Top Bar: Live Availability + NFC Tap Tag -->
+      <div class="flex items-center justify-between gap-gutter-xs">
+        <div data-component-id="chip-input" data-component-type="chip" data-component-variant="input" class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-surface-container-low/80 border border-outline-variant/60">
+          <span class="w-2 h-2 rounded-full bg-status-available shrink-0" aria-hidden="true"></span>
+          <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">Available for opportunities</span>
+        </div>
+
+        <div class="inline-flex items-center gap-gutter-xs px-2.5 py-1 rounded-full bg-surface-container-low/60 border border-outline-variant/50 text-on-surface-variant">
+          <svg class="w-3.5 h-3.5 text-primary-soft" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <path d="M6 8.32a7.43 7.43 0 0 1 0 7.36"></path>
+            <path d="M9.46 6.21a11.76 11.76 0 0 1 0 11.58"></path>
+            <path d="M12.91 4.1a15.91 15.91 0 0 1 .01 15.8"></path>
+          </svg>
+          <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-primary-soft">NFC</span>
+        </div>
+      </div>
+
+      <!-- Centered Profile Identity -->
+      <div class="flex flex-col items-center text-center gap-gutter-md">
+        <!-- Circular Profile Picture with Luminous Liquid Glass Halo -->
+        <div data-component-id="avatar-image" data-component-type="avatar" data-component-variant="image" role="img" aria-label="Mouad Gourita portrait" class="relative w-28 h-28 md:w-32 md:h-32 rounded-full p-1 bg-gradient-to-tr from-primary via-secondary to-primary-soft shadow-2xl shadow-primary/30">
+          <div class="relative w-full h-full rounded-full overflow-hidden border-2 border-surface bg-surface-container">
+            <div id="profile-fallback" hidden class="profile-image-fallback absolute inset-0 flex items-center justify-center text-3xl font-bold tracking-tight text-white">MG</div>
+            <img src="assets/mouad-gourita-profile.jpg" alt="Mouad Gourita — Full Stack Developer" class="relative z-10 w-full h-full object-cover" onerror="this.hidden=true;document.getElementById('profile-fallback').hidden=false">
+          </div>
+        </div>
+
+        <div class="flex flex-col items-center gap-gutter-xs max-w-md">
+          <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-display text-display-lg-mobile md:text-display-lg text-on-surface text-balance">Mouad Gourita</h1>
+
+          <div class="flex flex-wrap items-center justify-center gap-gutter-sm">
+            <p data-component-id="typography-label" data-component-type="typography" data-component-variant="label" data-design-text-token="title-md" class="font-title text-title-md text-primary-soft">Full Stack Developer</p>
+            <span class="text-outline" aria-hidden="true">•</span>
+            <div class="inline-flex items-center gap-gutter-xs text-on-surface-variant">
+              <span class="material-symbols-outlined text-[16px] text-secondary-soft" aria-hidden="true">location_on</span>
+              <span data-design-text-token="label-md" class="font-label text-label-md">Morocco</span>
+            </div>
+          </div>
+
+          <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty mt-gutter-xs">Building modern digital experiences through clean code and creative solutions.</p>
+        </div>
+      </div>
+
+      <!-- Primary CTA: Save Contact -->
+      <button id="save-contact-btn" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="w-full min-h-[52px] inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3.5 rounded-full bg-primary text-on-primary border border-primary-glow/60 liquid-cta hover:bg-primary-glow hover:-translate-y-0.5 active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary-soft transition-all duration-state-change ease-state-change">
+        <span class="material-symbols-outlined text-[20px]" aria-hidden="true">person_add</span>
+        <span data-design-text-token="label-lg" class="font-label text-label-lg">Save Contact</span>
+      </button>
+
+      <div class="grid grid-cols-2 gap-gutter-sm" aria-label="Download CV">
+        <a href="CV/Mouad%20Gourita%20En.pdf" download="Mouad-Gourita-CV-English.pdf" class="min-h-[48px] inline-flex items-center justify-center gap-gutter-sm px-gutter-md rounded-full bg-surface-container-low/80 text-on-surface border border-outline-variant/60 hover:border-primary-soft/60 hover:-translate-y-0.5 active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary-soft transition-all duration-state-change ease-state-change">
+          <span class="material-symbols-outlined text-[18px] text-primary-soft" aria-hidden="true">download</span>
+          <span class="font-label text-label-md">CV — EN</span>
+        </a>
+        <a href="CV/Mouad%20Gourita%20Fr.pdf" download="Mouad-Gourita-CV-Francais.pdf" class="min-h-[48px] inline-flex items-center justify-center gap-gutter-sm px-gutter-md rounded-full bg-surface-container-low/80 text-on-surface border border-outline-variant/60 hover:border-secondary-soft/60 hover:-translate-y-0.5 active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary-soft transition-all duration-state-change ease-state-change">
+          <span class="material-symbols-outlined text-[18px] text-secondary-soft" aria-hidden="true">download</span>
+          <span class="font-label text-label-md">CV — FR</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- 2. BENTO QUICK-ACTION GRID -->
+    <section aria-label="Direct channels" class="animate-spatial stagger-1 grid grid-cols-2 md:grid-cols-3 gap-gutter-sm">
+    
+        <a href="https://github.com/Gourita-M" target="_blank" rel="noopener noreferrer" aria-label="Visit Mouad Gourita on GitHub" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="quick-link liquid-glass-tile min-h-[64px] p-3 md:p-gutter-md rounded-md border border-outline-variant/60 flex items-center justify-between gap-gutter-xs hover:border-primary-soft/50 hover:-translate-y-0.5 active:scale-[0.97] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary-soft transition-all duration-state-change ease-state-change">
+        <div class="flex items-center gap-gutter-sm min-w-0">
+          <span class="quick-link-icon w-8 h-8 md:w-9 md:h-9 rounded-sm bg-surface-container-low/90 border border-outline-variant/50 flex items-center justify-center shrink-0">
+            <svg class="w-4 h-4 text-on-surface" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5c.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34c-.46-1.16-1.11-1.47-1.11-1.47c-.91-.62.07-.6.07-.6c1 .07 1.53 1.03 1.53 1.03c.87 1.52 2.34 1.07 2.91.83c.09-.65.35-1.09.63-1.34c-2.22-.25-4.55-1.11-4.55-4.92c0-1.11.38-2 1.03-2.71c-.1-.25-.45-1.29.1-2.64c0 0 .84-.27 2.75 1.02c.79-.22 1.65-.33 2.5-.33c.85 0 1.71.11 2.5.33c1.91-1.29 2.75-1.02 2.75-1.02c.55 1.35.2 2.39.1 2.64c.65.71 1.03 1.6 1.03 2.71c0 3.82-2.34 4.66-4.57 4.91c.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z"></path>
+            </svg>
+          </span>
+          <div class="flex flex-col min-w-0">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface">GitHub</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">Repos</span>
+          </div>
+        </div>
+        <span class="material-symbols-outlined text-[16px] text-outline shrink-0 hidden md:inline-block" aria-hidden="true">arrow_outward</span>
+      </a>
+
+      <a href="https://www.linkedin.com/in/mouad-gourita/" target="_blank" rel="noopener noreferrer" aria-label="Visit Mouad Gourita on LinkedIn" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="quick-link liquid-glass-tile min-h-[64px] p-3 md:p-gutter-md rounded-md border border-outline-variant/60 flex items-center justify-between gap-gutter-xs hover:border-primary-soft/50 hover:-translate-y-0.5 active:scale-[0.97] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary-soft transition-all duration-state-change ease-state-change">
+        <div class="flex items-center gap-gutter-sm min-w-0">
+          <span class="quick-link-icon w-8 h-8 md:w-9 md:h-9 rounded-sm bg-surface-container-low/90 border border-outline-variant/50 flex items-center justify-center shrink-0">
+            <svg class="w-4 h-4 text-primary-soft" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"></path>
+            </svg>
+          </span>
+          <div class="flex flex-col min-w-0">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface">LinkedIn</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">Profile</span>
+          </div>
+        </div>
+        <span class="material-symbols-outlined text-[16px] text-outline shrink-0 hidden md:inline-block" aria-hidden="true">arrow_outward</span>
+      </a>
+
+        <a href="https://wa.me/212648686699" target="_blank" rel="noopener noreferrer" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="liquid-glass-tile min-h-[64px] p-3 md:p-gutter-md rounded-md border border-outline-variant/60 flex items-center justify-between gap-gutter-xs hover:border-status-available/50 hover:-translate-y-0.5 active:scale-[0.97] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary-soft transition-all duration-state-change ease-state-change">
+        <div class="flex items-center gap-gutter-sm min-w-0">
+          <span class="w-8 h-8 md:w-9 md:h-9 rounded-sm bg-surface-container-low/90 border border-outline-variant/50 flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined text-[18px] text-status-available" aria-hidden="true">chat</span>
+          </span>
+          <div class="flex flex-col min-w-0">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface">WhatsApp</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">Instant chat</span>
+          </div>
+        </div>
+        <span class="material-symbols-outlined text-[16px] text-outline shrink-0 hidden md:inline-block" aria-hidden="true">arrow_outward</span>
+      </a>
+
+      <a href="tel:+212648686699" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="liquid-glass-tile min-h-[64px] p-3 md:p-gutter-md rounded-md border border-outline-variant/60 flex items-center justify-between gap-gutter-xs hover:border-primary-soft/50 hover:-translate-y-0.5 active:scale-[0.97] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary-soft transition-all duration-state-change ease-state-change">
+        <div class="flex items-center gap-gutter-sm min-w-0">
+          <span class="w-8 h-8 md:w-9 md:h-9 rounded-sm bg-surface-container-low/90 border border-outline-variant/50 flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined text-[18px] text-primary-soft" aria-hidden="true">call</span>
+          </span>
+          <div class="flex flex-col min-w-0">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface">Call Me</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">Direct line</span>
+          </div>
+        </div>
+        <span class="material-symbols-outlined text-[16px] text-outline shrink-0 hidden md:inline-block" aria-hidden="true">arrow_outward</span>
+      </a>
+
+      <a href="mailto:mouad.gourita@gmail.com" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="liquid-glass-tile min-h-[64px] p-3 md:p-gutter-md rounded-md border border-outline-variant/60 flex items-center justify-between gap-gutter-xs hover:border-secondary-soft/50 hover:-translate-y-0.5 active:scale-[0.97] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary-soft transition-all duration-state-change ease-state-change">
+        <div class="flex items-center gap-gutter-sm min-w-0">
+          <span class="w-8 h-8 md:w-9 md:h-9 rounded-sm bg-surface-container-low/90 border border-outline-variant/50 flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined text-[18px] text-secondary-soft" aria-hidden="true">mail</span>
+          </span>
+          <div class="flex flex-col min-w-0">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface">Send Email</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">Mail app</span>
+          </div>
+        </div>
+        <span class="material-symbols-outlined text-[16px] text-outline shrink-0 hidden md:inline-block" aria-hidden="true">arrow_outward</span>
+      </a>
+
+      
+
+
+      <a href="https://www.instagram.com/mouad.gourita" target="_blank" rel="noopener noreferrer" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="liquid-glass-tile min-h-[64px] p-3 md:p-gutter-md rounded-md border border-outline-variant/60 flex items-center justify-between gap-gutter-xs hover:border-secondary-soft/50 hover:-translate-y-0.5 active:scale-[0.97] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary-soft transition-all duration-state-change ease-state-change">
+        <div class="flex items-center gap-gutter-sm min-w-0">
+          <span class="w-8 h-8 md:w-9 md:h-9 rounded-sm bg-surface-container-low/90 border border-outline-variant/50 flex items-center justify-center shrink-0">
+            <svg class="w-4 h-4 text-secondary-soft" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2m-.2 2A3.6 3.6 0 0 0 4 7.6v8.8C4 18.39 5.61 20 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6C20 5.61 18.39 4 16.4 4H7.6m9.65 1.5a1.25 1.25 0 0 1 1.25 1.25A1.25 1.25 0 0 1 17.25 8A1.25 1.25 0 0 1 16 6.75a1.25 1.25 0 0 1 1.25-1.25M12 7a5 5 0 0 1 5 5a5 5 0 0 1-5 5a5 5 0 0 1-5-5a5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3a3 3 0 0 0 3 3a3 3 0 0 0 3-3a3 3 0 0 0-3-3z"></path>
+            </svg>
+          </span>
+          <div class="flex flex-col min-w-0">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface">Instagram</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">Social</span>
+          </div>
+        </div>
+        <span class="material-symbols-outlined text-[16px] text-outline shrink-0 hidden md:inline-block" aria-hidden="true">arrow_outward</span>
+      </a>
+    </section>
+
+    <!-- 3. BENTO ABOUT ME + TECH STACK -->
+    <section aria-label="About and skills" class="animate-spatial stagger-2 grid grid-cols-1 md:grid-cols-2 gap-gutter-md items-stretch">
+      <!-- About Me Bento Card -->
+      <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="liquid-glass p-gutter-lg rounded-lg border border-outline-variant/60 flex flex-col gap-gutter-md">
+        <header class="flex items-center gap-gutter-sm">
+          <span class="material-symbols-outlined text-[18px] text-primary-soft" aria-hidden="true">person</span>
+          <h2 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">About Me</h2>
+        </header>
+        <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+          Passionate Full Stack Developer interested in building scalable web applications, exploring backend technologies, and creating useful digital solutions.
+        </p>
+      </article>
+
+      <!-- Skills Bento Card -->
+      <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="liquid-glass p-gutter-lg rounded-lg border border-outline-variant/60 flex flex-col gap-gutter-md">
+        <header class="flex items-center gap-gutter-sm">
+          <span class="material-symbols-outlined text-[18px] text-secondary-soft" aria-hidden="true">code_blocks</span>
+          <h2 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Tech Stack</h2>
+        </header>
+        <div class="flex flex-wrap items-center gap-gutter-sm" aria-label="Technologies">
+          <span class="inline-flex items-center px-3 py-1.5 rounded-full bg-surface-container-low/80 text-on-surface border border-outline-variant/60 text-label-md">Java</span>
+          <span class="inline-flex items-center px-3 py-1.5 rounded-full bg-surface-container-low/80 text-on-surface border border-outline-variant/60 text-label-md">Spring Boot</span>
+          <span class="inline-flex items-center px-3 py-1.5 rounded-full bg-surface-container-low/80 text-on-surface border border-outline-variant/60 text-label-md">PHP</span>
+          <span class="inline-flex items-center px-3 py-1.5 rounded-full bg-surface-container-low/80 text-on-surface border border-outline-variant/60 text-label-md">Laravel</span>
+          <span class="inline-flex items-center px-3 py-1.5 rounded-full bg-surface-container-low/80 text-on-surface border border-outline-variant/60 text-label-md">React</span>
+          <span class="inline-flex items-center px-3 py-1.5 rounded-full bg-surface-container-low/80 text-on-surface border border-outline-variant/60 text-label-md">JavaScript</span>
+          <span class="inline-flex items-center px-3 py-1.5 rounded-full bg-surface-container-low/80 text-on-surface border border-outline-variant/60 text-label-md">TypeScript</span>
+          <span class="inline-flex items-center px-3 py-1.5 rounded-full bg-surface-container-low/80 text-on-surface border border-outline-variant/60 text-label-md">PostgreSQL</span>
+          <span class="inline-flex items-center px-3 py-1.5 rounded-full bg-surface-container-low/80 text-on-surface border border-outline-variant/60 text-label-md">MySQL</span>
+          <span class="inline-flex items-center px-3 py-1.5 rounded-full bg-surface-container-low/80 text-on-surface border border-outline-variant/60 text-label-md">REST APIs</span>
+          <span class="inline-flex items-center px-3 py-1.5 rounded-full bg-surface-container-low/80 text-on-surface border border-outline-variant/60 text-label-md">Git &amp; GitHub</span>
+        </div>
+      </article>
+    </section>
+
+    <!-- 6. MINIMAL FOOTER -->
+    <footer class="animate-spatial stagger-5 pt-gutter-md border-t border-outline-variant/40 flex flex-col items-center text-center gap-gutter-xs">
+      <div class="inline-flex items-center gap-gutter-sm text-on-surface-variant">
+        <svg class="w-4 h-4 text-primary-soft" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+          <path d="M6 8.32a7.43 7.43 0 0 1 0 7.36"></path>
+          <path d="M9.46 6.21a11.76 11.76 0 0 1 0 11.58"></path>
+          <path d="M12.91 4.1a15.91 15.91 0 0 1 .01 15.8"></path>
+          <path d="M16.37 2a20.16 20.16 0 0 1 0 20"></path>
+        </svg>
+        <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">Thanks for connecting!</span>
+      </div>
+      <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">
+        Made with passion in Morocco.
+      </p>
+    </footer>
+
+  </main>
+
+  <!-- Interactive Contact Saved Toast -->
+  <div id="contact-toast" role="status" aria-live="polite" hidden class="fixed bottom-6 left-1/2 -translate-x-1/2 z-50 inline-flex items-center gap-gutter-sm px-gutter-md py-3 rounded-full liquid-glass border border-primary-soft/50 text-on-surface shadow-2xl">
+    <span class="material-symbols-outlined text-[18px] text-status-available" aria-hidden="true">check_circle</span>
+    <span data-design-text-token="label-md" class="font-label text-label-md">vCard contact ready to save</span>
+  </div>
+
+  <script>
+    (function () {
+      var saveBtn = document.getElementById('save-contact-btn');
+      var toast = document.getElementById('contact-toast');
+      var toastTimer;
+
+      if (saveBtn && toast) {
+        saveBtn.addEventListener('click', function () {
+          var vcard = [
+            'BEGIN:VCARD',
+            'VERSION:3.0',
+            'FN:Mouad Gourita',
+            'N:Gourita;Mouad;;;',
+            'TITLE:Full Stack Developer',
+            'TEL;TYPE=CELL:+212648686699',
+            'EMAIL:mouad.gourita@gmail.com',
+            'ADR;TYPE=HOME:;;Morocco;;;;',
+            'URL:https://github.com/Gourita-M',
+            'END:VCARD'
+          ].join('\r\n');
+          var blob = new Blob([vcard], { type: 'text/vcard;charset=utf-8' });
+          var url = URL.createObjectURL(blob);
+          var link = document.createElement('a');
+          link.href = url;
+          link.download = 'mouad-gourita.vcf';
+          document.body.appendChild(link);
+          link.click();
+          link.remove();
+          URL.revokeObjectURL(url);
+
+          toast.querySelector('[data-design-text-token]').textContent = 'Contact saved';
+          toast.hidden = false;
+          clearTimeout(toastTimer);
+          toastTimer = setTimeout(function () {
+            toast.hidden = true;
+          }, 2600);
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>
