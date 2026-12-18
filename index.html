@@ -106,39 +106,86 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
     }
     [hidden] { display: none !important; }
 
+    /* Deep-space backdrop */
+    body {
+      position: relative;
+      isolation: isolate;
+      min-height: 100vh;
+      background: #03040a;
+    }
+
+    body::before {
+      content: "";
+      position: fixed;
+      inset: -20%;
+      z-index: -1;
+      pointer-events: none;
+      background:
+        radial-gradient(circle at 18% 18%, rgba(67, 97, 255, 0.34), transparent 24%),
+        radial-gradient(circle at 82% 12%, rgba(142, 67, 255, 0.30), transparent 27%),
+        radial-gradient(circle at 72% 78%, rgba(32, 101, 255, 0.20), transparent 30%);
+      filter: blur(46px);
+      animation: ambientDrift 18s ease-in-out infinite alternate;
+    }
+
+    @keyframes ambientDrift {
+      from { transform: translate3d(-2%, -1%, 0) scale(1); }
+      to { transform: translate3d(2%, 2%, 0) scale(1.08); }
+    }
+
     /* 2026 Spatial Aurora Backdrop */
     .spatial-backdrop {
-      background-color: #0B0E17;
+      background-color: #03040a;
       background-image:
-        radial-gradient(ellipse 90% 55% at 50% -15%, rgba(77, 142, 255, 0.24), transparent 65%),
-        radial-gradient(ellipse 65% 50% at 90% 15%, rgba(109, 59, 215, 0.22), transparent 60%),
-        radial-gradient(ellipse 75% 55% at 10% 75%, rgba(37, 99, 235, 0.14), transparent 65%);
+        radial-gradient(ellipse 90% 55% at 50% -15%, rgba(77, 142, 255, 0.20), transparent 65%),
+        radial-gradient(ellipse 65% 50% at 90% 15%, rgba(109, 59, 215, 0.18), transparent 60%),
+        radial-gradient(ellipse 75% 55% at 10% 75%, rgba(37, 99, 235, 0.12), transparent 65%);
     }
 
     /* 2026 Liquid Glass Surface with Specular Rim Light */
     .liquid-glass {
-      background: linear-gradient(155deg, rgba(34, 39, 62, 0.62) 0%, rgba(18, 22, 36, 0.72) 100%);
-      backdrop-filter: blur(28px) saturate(160%);
-      -webkit-backdrop-filter: blur(28px) saturate(160%);
+      background: linear-gradient(145deg, rgba(255, 255, 255, 0.105) 0%, rgba(255, 255, 255, 0.045) 100%);
+      backdrop-filter: blur(20px) saturate(165%);
+      -webkit-backdrop-filter: blur(20px) saturate(165%);
+      border: 1px solid rgba(255, 255, 255, 0.16);
       box-shadow:
-        inset 0 1px 0 0 rgba(255, 255, 255, 0.14),
-        inset 0 0 0 1px rgba(255, 255, 255, 0.05),
-        0 20px 44px -14px rgba(0, 0, 0, 0.65);
+        inset 0 1px 0 0 rgba(255, 255, 255, 0.18),
+        inset 0 0 0 1px rgba(255, 255, 255, 0.025),
+        0 24px 60px -18px rgba(0, 0, 0, 0.82),
+        0 0 45px -32px rgba(105, 126, 255, 0.55);
     }
 
     .liquid-glass-tile {
-      background: linear-gradient(160deg, rgba(34, 39, 62, 0.52) 0%, rgba(24, 28, 46, 0.68) 100%);
-      backdrop-filter: blur(20px) saturate(150%);
-      -webkit-backdrop-filter: blur(20px) saturate(150%);
+      position: relative;
+      overflow: hidden;
+      background: linear-gradient(155deg, rgba(255, 255, 255, 0.095) 0%, rgba(255, 255, 255, 0.035) 100%);
+      backdrop-filter: blur(20px) saturate(165%);
+      -webkit-backdrop-filter: blur(20px) saturate(165%);
+      border: 1px solid rgba(255, 255, 255, 0.15);
       box-shadow:
-        inset 0 1px 0 0 rgba(255, 255, 255, 0.11),
-        0 12px 28px -10px rgba(0, 0, 0, 0.5);
+        inset 0 1px 0 0 rgba(255, 255, 255, 0.16),
+        0 14px 34px -12px rgba(0, 0, 0, 0.72);
     }
 
+    .liquid-glass-tile::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      background: linear-gradient(115deg, transparent 25%, rgba(255, 255, 255, 0.13) 48%, transparent 68%);
+      transform: translateX(-120%);
+      transition: transform 700ms cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .liquid-glass-tile:hover::after { transform: translateX(120%); }
+
     .liquid-cta {
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
       box-shadow:
         inset 0 1px 0 0 rgba(255, 255, 255, 0.35),
-        0 12px 32px -6px rgba(37, 99, 235, 0.55);
+        0 14px 38px -8px rgba(37, 99, 235, 0.65),
+        0 0 28px rgba(109, 59, 215, 0.18);
     }
 
     /* Smooth staggered entrance (transform + opacity only) */
@@ -186,6 +233,20 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
     .quick-link-icon {
       transition: transform 250ms cubic-bezier(0.16, 1, 0.3, 1);
     }
+
+    .glass-float {
+      animation: glassFloat 5s ease-in-out infinite;
+    }
+
+    @keyframes glassFloat {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-5px); }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      body::before,
+      .glass-float { animation: none; }
+    }
   </style>
 </head>
 <body class="spatial-backdrop text-on-surface font-body antialiased selection:bg-primary/30 selection:text-on-surface">
@@ -214,7 +275,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
       <!-- Centered Profile Identity -->
       <div class="flex flex-col items-center text-center gap-gutter-md">
         <!-- Circular Profile Picture with Luminous Liquid Glass Halo -->
-        <div data-component-id="avatar-image" data-component-type="avatar" data-component-variant="image" role="img" aria-label="Mouad Gourita portrait" class="relative w-28 h-28 md:w-32 md:h-32 rounded-full p-1 bg-gradient-to-tr from-primary via-secondary to-primary-soft shadow-2xl shadow-primary/30">
+        <div data-component-id="avatar-image" data-component-type="avatar" data-component-variant="image" role="img" aria-label="Mouad Gourita portrait" class="glass-float relative w-28 h-28 md:w-32 md:h-32 rounded-full p-1 bg-gradient-to-tr from-primary via-secondary to-primary-soft shadow-2xl shadow-primary/30">
           <div class="relative w-full h-full rounded-full overflow-hidden border-2 border-surface bg-surface-container">
             <div id="profile-fallback" hidden class="profile-image-fallback absolute inset-0 flex items-center justify-center text-3xl font-bold tracking-tight text-white">MG</div>
             <img src="assets/mouad-gourita-profile.jpg" alt="Mouad Gourita — Full Stack Developer" class="relative z-10 w-full h-full object-cover" onerror="this.hidden=true;document.getElementById('profile-fallback').hidden=false">
